@@ -1,0 +1,3 @@
+variant,total_sessions,product_views,add_to_carts,checkouts_initiated,orders_completed,view_rate_pct,view_to_cart_pct,cart_to_checkout_pct,checkout_completion_pct,overall_cvr_pct,avg_order_value_inr,avg_checkout_sec
+control,24959,19036,6480,3600,2269,76.27,34.04,55.56,63.03,9.09,1853.59,93.9
+treatment,25041,19089,6902,4069,2814,76.23,36.16,58.95,69.16,11.24,1869.74,56.3

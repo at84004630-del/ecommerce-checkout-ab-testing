@@ -1,0 +1,51 @@
+{
+  "total_sessions": 50000,
+  "srm_check": {
+    "control_n": 24959,
+    "treatment_n": 25041,
+    "control_share_pct": 49.92,
+    "chi2_stat": 0.1345,
+    "p_value": 0.7138,
+    "srm_passed": true
+  },
+  "overall_cvr_test": {
+    "control_rate": 0.090909,
+    "treatment_rate": 0.112376,
+    "abs_diff_pp": 2.147,
+    "rel_lift_pct": 23.61,
+    "ci_95_abs_pp": [
+      1.617,
+      2.676
+    ],
+    "z_stat": 7.9419,
+    "p_value": 1.9984014443252818e-15,
+    "significant_at_0_05": true,
+    "statistical_power": 1.0
+  },
+  "checkout_completion_test": {
+    "control_rate": 0.630278,
+    "treatment_rate": 0.69157,
+    "abs_diff_pp": 6.129,
+    "rel_lift_pct": 9.72,
+    "ci_95_abs_pp": [
+      4.008,
+      8.251
+    ],
+    "z_stat": 5.6663,
+    "p_value": 1.459266196768283e-08,
+    "significant_at_0_05": true,
+    "statistical_power": 0.9999
+  },
+  "guardrail_aov": {
+    "control_aov_inr": 1853.59,
+    "treatment_aov_inr": 1869.74,
+    "p_value": 0.43,
+    "no_aov_degradation": true
+  },
+  "checkout_duration": {
+    "control_avg_sec": 93.9,
+    "treatment_avg_sec": 56.3,
+    "reduction_pct": 40.1,
+    "p_value": 0.0
+  }
+}

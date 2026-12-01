@@ -1,0 +1,5 @@
+device,control_sessions,treatment_sessions,control_cvr_pct,treatment_cvr_pct,abs_lift_pp,rel_lift_pct
+Desktop,2562,2483,7.1,10.15,3.05,42.96
+Android App,13424,13534,9.62,11.96,2.34,24.32
+Mobile Web,3948,3961,7.32,8.94,1.62,22.13
+iOS App,5025,5063,10.07,11.63,1.56,15.49
