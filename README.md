@@ -2,7 +2,10 @@
 
 **Tech Stack:** Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn) • SQL (CTEs & Funnel Aggregations) • Hypothesis Testing (Two-Proportion Z-Test, Chi-Square SRM, Welch's t-test)
 
-A controlled **50,000-session product experimentation & funnel analysis** evaluating an **Express 1-Click UPI Checkout + Size-Confidence Nudge** (`treatment`) against the standard 4-step checkout flow (`control`).
+A **50,000-session A/B test & funnel analysis** comparing a faster **1-Click UPI Checkout + Size-Guide Popup** (`treatment`) against the standard 4-step checkout (`control`) to answer:
+1. **Where do shoppers drop off most in the purchase funnel?**
+2. **Does the new checkout increase completed orders without lowering average order value?**
+3. **Should the product team roll out the feature to 100% of users?**
 
 ---
 
